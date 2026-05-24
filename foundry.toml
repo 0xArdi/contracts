@@ -1,6 +1,9 @@
 [profile.default]
 src = 'contracts'
 out = 'out'
+evm_version = "london"
+optimizer = true
+optimizer_runs = 200
 
 fs_permissions = [{ access = "read-write", path = "./"}]
 

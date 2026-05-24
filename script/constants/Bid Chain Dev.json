@@ -1,0 +1,15 @@
+{
+    "feeManager": "0x42474BBbad35E4565D625C54f40D1f33Bfa91033",
+    "allowedManager": "0x42474BBbad35E4565D625C54f40D1f33Bfa91033",
+    "team": "0x42474BBbad35E4565D625C54f40D1f33Bfa91033",
+    "emergencyCouncil": "0x42474BBbad35E4565D625C54f40D1f33Bfa91033",
+    "WETH": "0xBf52aE50Df3214B475A35774b0eF0dD98Ecb48EF",
+    "whitelistTokens": [
+        "0x3f6Cb32e3dD12281e3F984D606830B4ef85e383c",
+        "0xBf52aE50Df3214B475A35774b0eF0dD98Ecb48EF"
+    ],
+    "minter": {
+        "liquid": [],
+        "locked": []
+    }
+}
